@@ -7,6 +7,18 @@ class ArticlesController < ApplicationController
   def index 
     @articles = Article.all
   end 
+
+  def new
+
+  end
+
+  def create
+    @articles = Article.new(params.require(:articles).permit(:title, :description))
+    @articles.save
+    redirect_to articles_path(@articles)
+    # render plain: @articles.inspect
+  end
+
  
 
  
