@@ -5,3 +5,4 @@ class AddTimestampToArticle < ActiveRecord::Migration[7.1]
     add_column :articles, :updated_at, :datetime
   end
 end
+z
