@@ -12,9 +12,7 @@
 
   <body>
     
-    <% flash.each do |name, msg| %>
-      <p><%= msg %></p>
-    <% end %>
+    <%= render 'layouts/messages' %>
     <%= yield %>
     
   </body>
